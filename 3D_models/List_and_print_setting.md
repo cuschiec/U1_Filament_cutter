@@ -34,8 +34,8 @@ A simplified DXF file (reinforcement in the gear area is not needed) is loaded i
     Main lever thickness: 6.0mm
     Lever tail thickness: 3.4mm
     
-## 1x Cutter lever OPTION TO BE TESTED: (3D printed, seems to be too weak)
-this is the cutter lever, I've tried to print it but PLA is too weak to do the work, so I decided to machine it from aluminum, but maybe harder material loaded with CF could do the trick. 
+## 1x Cutter lever OPTION TO BE TESTED: (3D printed, NOT usable)
+this is the cutter lever, I've tried to print it but PLA is too weak to do the work, so I decided to machine it from aluminum, also PA6-CF is not strong enough to handle the cut force 
   ### Print setting: 
     Layer: 0.2mm 
     Perimeters: 5
@@ -47,6 +47,10 @@ this is the cutter lever, I've tried to print it but PLA is too weak to do the w
 
 ## 1x Cut block
 this is the reaction installed on the U1 frame
+
+**Variant A:** Cut_block_V1.01.STL for single piece mounted on frame
+
+**Variant B:** Cut_block_M3_insert_V1.00.STL + Cut_block_M3_spacer_V1.00.STL for removable version (M3 threaded insert -D4.6mm L5.7mm-  +  M3x16 hex socket head screw needed)
   ### Print setting (print it on the side): 
     Layer: 0.2mm 
     Perimeters: 5
